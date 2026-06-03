@@ -12,9 +12,9 @@
     <Product>RIVORA Framework</Product>
     <Copyright>Copyright © RIVORA $(CurrentYear). All rights reserved.</Copyright>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
-    <RepositoryUrl>https://github.com/vantaflow/RVR.Framework</RepositoryUrl>
+    <RepositoryUrl>https://github.com/vantaflow/RIVORA</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
-    <PackageProjectUrl>https://github.com/vantaflow/RVR.Framework</PackageProjectUrl>
+    <PackageProjectUrl>https://github.com/vantaflow/RIVORA</PackageProjectUrl>
     <PackageTags>rivora;framework;dotnet;enterprise;modular;clean-architecture</PackageTags>
     <Description>RIVORA Framework - Enterprise .NET 9 Modular Framework</Description>
 
