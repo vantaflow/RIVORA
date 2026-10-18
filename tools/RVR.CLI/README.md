@@ -239,4 +239,4 @@ RIVORA est un framework .NET 9 enterprise avec :
 
 ## License
 
-MIT - [Vanta Flow](https://github.com/vantaflow)
+MIT - [vantaflow](https://github.com/vantaflow)

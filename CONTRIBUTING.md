@@ -538,7 +538,7 @@ Pour les nouvelles features, mettez à jour :
 
 ## 👥 Contributeurs Principaux
 
-- **Vanta Flow** ([@vantaflow](https://github.com/vantaflow)) - Créateur et Maintainer.
+- **vantaflow** ([@vantaflow](https://github.com/vantaflow)) - Créateur et Maintainer.
 - **Gemini CLI** (Google AI) - Co-développeur et Assistant IA.
 
 ---

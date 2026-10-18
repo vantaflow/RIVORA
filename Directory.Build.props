@@ -7,7 +7,7 @@
     <SuppressCheckGrpcNetClientFactoryVersion>true</SuppressCheckGrpcNetClientFactoryVersion>
 
     <!-- Shared NuGet package metadata -->
-    <Authors>Vanta FlowZ</Authors>
+    <Authors>vantaflowZ</Authors>
     <Company>RIVORA</Company>
     <Product>RIVORA Framework</Product>
     <Copyright>Copyright © RIVORA $(CurrentYear). All rights reserved.</Copyright>
