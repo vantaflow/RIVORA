@@ -30,7 +30,7 @@ builder.Services.AddRvrPluginSystem(builder.Configuration);
     "Signature": {
       "VerifySignatures": true,
       "AllowUnsigned": false,
-      "TrustedSigners": ["Rivora", "Vanta Flow"]
+      "TrustedSigners": ["Rivora", "VantaFlow"]
     },
     "Compatibility": {
       "StrictVersionCheck": true,
